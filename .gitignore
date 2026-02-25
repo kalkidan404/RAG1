@@ -1,0 +1,12 @@
+.env
+# Python virtual environment
+.venv/
+venv/
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+
+# Other common ignores
+*.egg-info/
+*.pyo
